@@ -6,7 +6,7 @@ A calculator app that cant calculate and just explodes
 
 ```
 git clone https://github.com/isellcracktooldppl-pixel/boomcalc
-cd boomcalc
+cd boomcalc/boomcalc
 cargo build --release
 ./target/release/boomcalc
 ```
